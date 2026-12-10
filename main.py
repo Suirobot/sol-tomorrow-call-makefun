@@ -13,8 +13,8 @@ and that covering flow — not fresh longs — carries the close higher.
 import os
 
 LINE = (
-    "SOL closes tomorrow at $66.40: perp shorts crowded on negative "
-    "funding get squeezed through $63.27, and their forced buybacks, "
+    "SOL closes tomorrow at $66.40: shorts on negative funding get "
+    "squeezed through today's $63.27 high, and their forced buybacks, "
     "not new longs, do the lifting."
 )
 
